@@ -1,0 +1,142 @@
+{
+  "nav": { "dashboard": "Dashboard", "explorer": "Explorer", "profile": "Profile" },
+  "wallet": {
+    "connect": "Connect Wallet",
+    "disconnect": "Disconnect",
+    "connected": "Connected",
+    "connecting": "Connecting...",
+    "notConnected": "Not Connected"
+  },
+  "escrow": {
+    "create": "Create Escrow",
+    "title": "Escrow",
+    "status": {
+      "active": "Active",
+      "releaseRequested": "Release Requested",
+      "disputed": "Disputed",
+      "expired": "Expired",
+      "completed": "Completed",
+      "cancelled": "Cancelled"
+    },
+    "fields": {
+      "client": "Client",
+      "freelancer": "Freelancer",
+      "amount": "Amount",
+      "deadline": "Deadline",
+      "milestone": "Milestone",
+      "milestones": "Milestones"
+    },
+    "actions": {
+      "submit": "Submit Work",
+      "approve": "Approve & Release Funds",
+      "reject": "Reject",
+      "dispute": "Raise Dispute",
+      "cancel": "Cancel Escrow"
+    },
+    "ownershipTransfer": {
+      "title": "Transfer ownership",
+      "description": "Hand your role in this escrow to another Stellar address. The new owner must accept before the transfer takes effect.",
+      "fields": {
+        "newOwner": "New owner address",
+        "newOwnerPlaceholder": "G…",
+        "expiresAt": "Request expires"
+      },
+      "actions": {
+        "request": "Request transfer",
+        "accept": "Accept transfer",
+        "reject": "Reject transfer",
+        "cancel": "Cancel request"
+      },
+      "status": {
+        "pending": "Awaiting acceptance",
+        "accepted": "Transfer accepted",
+        "rejected": "Transfer rejected",
+        "expired": "Request expired",
+        "cancelled": "Request cancelled"
+      },
+      "messages": {
+        "requested": "Ownership transfer requested. Waiting for the new owner to accept.",
+        "incoming": "You have been asked to take over this escrow.",
+        "accepted": "Ownership transferred. The new owner now controls this escrow role.",
+        "rejected": "The ownership transfer was rejected. You remain the owner.",
+        "expired": "This transfer request expired before it was accepted. Create a new request to try again.",
+        "cancelled": "The ownership transfer request was cancelled."
+      },
+      "confirm": {
+        "request": "Transfer ownership of this escrow to this address?",
+        "accept": "Accept ownership of this escrow? You will take on its obligations.",
+        "reject": "Reject this ownership transfer?",
+        "cancel": "Cancel this ownership transfer request?"
+      },
+      "errors": {
+        "invalidAddress": "Enter a valid Stellar address.",
+        "sameOwner": "The new owner must be a different address.",
+        "failed": "Ownership transfer failed. Please try again."
+      }
+    }
+  },
+  "milestone": {
+    "status": {
+      "pending": "Pending",
+      "submitted": "Submitted",
+      "approved": "Approved",
+      "rejected": "Rejected",
+      "disputed": "Disputed"
+    }
+  },
+  "common": {
+    "loading": "Loading...",
+    "error": "An error occurred",
+    "notFound": "Not found",
+    "save": "Save",
+    "cancel": "Cancel",
+    "confirm": "Confirm",
+    "back": "Back",
+    "next": "Next",
+    "search": "Search",
+    "filter": "Filter",
+    "noResults": "No results found"
+  },
+  "network": { "mainnet": "Mainnet", "testnet": "Testnet" },
+  "home": {
+    "howItWorks": "How It Works",
+    "features": { "title": "Built for Freelancers & Clients" },
+    "cta": {
+      "title": "Ready to Build Trust On-Chain?",
+      "desc": "Connect your Freighter wallet and create your first escrow in minutes.",
+      "button": "Get Started →"
+    },
+    "how": {
+      "create": {
+        "title": "Create Escrow",
+        "desc": "Client locks funds and defines project milestones."
+      },
+      "deliver": {
+        "title": "Deliver Work",
+        "desc": "Freelancer works, then submits each milestone for review."
+      },
+      "release": {
+        "title": "Release Funds",
+        "desc": "Client approves, funds release automatically. Reputation updated."
+      }
+    },
+    "feature": {
+      "lock": {
+        "title": "Milestone-Based Locking",
+        "desc": "Funds are locked on-chain and only released when you approve each milestone. No trust required."
+      },
+      "rep": {
+        "title": "On-Chain Reputation",
+        "desc": "Every completed escrow builds your permanent, verifiable reputation score on the Stellar blockchain."
+      },
+      "dispute": {
+        "title": "Dispute Resolution",
+        "desc": "If issues arise, a trusted arbiter or the contract admin can fairly distribute locked funds."
+      },
+      "decentralized": {
+        "title": "Fully Decentralized",
+        "desc": "No intermediaries, no custody. All logic lives in a Soroban smart contract — open and auditable."
+      }
+    }
+  }
+}
